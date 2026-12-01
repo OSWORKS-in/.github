@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/logo/osworks-logo-dark.png">
-    <img src="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/logo/osworks-logo-light.png" alt="OSWORKS - Business Systems. Managed." width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/logo/osworks-logo-dark.png">
+    <img src="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/logo/osworks-logo-light.png" alt="OSWORKS - Business Systems. Managed." width="360">
   </picture>
 </div>
 
@@ -87,11 +87,11 @@ Tell us how you would like to contribute through the [interest form](https://for
 
 **OSWORKS** &middot; A unit of REALSME VENTURES PRIVATE LIMITED &middot; *Business Systems. Managed.*
 
-<a href="mailto:office@osworks.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/icons/icon-mail-white.png"><img src="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/icons/icon-mail.png" alt="Email" width="28" height="28"></picture></a>
+<a href="mailto:office@osworks.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/icons/icon-mail-white.png"><img src="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/icons/icon-mail.png" alt="Email" width="28" height="28"></picture></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/company/osworks-in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/icons/icon-linkedin-white.png"><img src="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/icons/icon-linkedin.png" alt="LinkedIn" width="28" height="28"></picture></a>
+<a href="https://www.linkedin.com/company/osworks-in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/icons/icon-linkedin-white.png"><img src="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/icons/icon-linkedin.png" alt="LinkedIn" width="28" height="28"></picture></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/OSWORKS-in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/icons/icon-github-white.png"><img src="https://raw.githubusercontent.com/OSWORKS-in/OSWORKS/main/assets/icons/icon-github.png" alt="GitHub" width="28" height="28"></picture></a>
+<a href="https://github.com/OSWORKS-in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/icons/icon-github-white.png"><img src="https://raw.githubusercontent.com/OSWORKS-in/.github/main/profile/assets/icons/icon-github.png" alt="GitHub" width="28" height="28"></picture></a>
 
 [www.osworks.in](https://www.osworks.in) &middot; [office@osworks.in](mailto:office@osworks.in)
 
